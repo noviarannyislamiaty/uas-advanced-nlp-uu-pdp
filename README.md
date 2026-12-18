@@ -20,7 +20,7 @@ Pelindungan Data Pribadi (UU PDP).
 | `Modelfile` | Konfigurasi Ollama untuk model LLM + LoRA |
 | `outputs/` | Hasil evaluasi, prediksi data uji, penilaian manual, dan pemilihan epoch |
 | `screenshots/` | Tangkapan layar demo |
-| `demo/demo_uas.mp4` | Video demo dengan pembukaan, latar luar angkasa yang ramai, karakter pemandu astronot Astro yang bersuara, dan musik latar lucu (2 menit 45 detik) |
+| `demo/demo_uas.mp4` | Video demo dengan pembukaan, latar luar angkasa yang ramai, karakter pemandu astronot Astro yang bersuara lembut, musik latar lucu, dan penutup lucu (3 menit 4 detik) |
 | `Laporan UAS Advanced NLP - Noviaranny Islamiaty.pdf` | Laporan |
 | `Lampiran UAS Advanced NLP - Noviaranny Islamiaty.pdf` | Lampiran: link repositori, link video demo, tangkapan layar |
 
