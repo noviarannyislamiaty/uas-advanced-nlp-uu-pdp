@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+*.gguf
+merged/
+lora_out/
+t5_out/

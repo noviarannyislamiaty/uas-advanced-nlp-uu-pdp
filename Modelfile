@@ -1,0 +1,9 @@
+FROM ./model.gguf
+TEMPLATE """### Pertanyaan:
+{{ .Prompt }}
+### Jawaban:
+"""
+SYSTEM "Anda adalah asisten tanya-jawab untuk domain UU Pelindungan Data Pribadi. Jawab singkat dan akurat dalam bahasa Indonesia."
+PARAMETER temperature 0.3
+PARAMETER num_ctx 2048
+PARAMETER stop "###"
