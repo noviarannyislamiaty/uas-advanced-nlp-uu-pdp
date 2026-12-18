@@ -22,6 +22,7 @@ Pelindungan Data Pribadi (UU PDP).
 | `screenshots/` | Tangkapan layar demo |
 | `demo/demo_uas.mp4` | Video demo (sekitar 1 menit 45 detik) |
 | `Laporan UAS Advanced NLP - Noviaranny Islamiaty.pdf` | Laporan |
+| `Lampiran UAS Advanced NLP - Noviaranny Islamiaty.pdf` | Lampiran: link repositori, link video demo, tangkapan layar |
 
 ## Hasil pada data uji (53 pertanyaan)
 
