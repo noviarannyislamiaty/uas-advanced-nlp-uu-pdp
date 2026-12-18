@@ -128,7 +128,8 @@ with t1:
         st.caption(f"{nama} · {dt:.1f} ms · {len(out) + 1} token")
         if att:
             st.markdown("**Bobot atensi** (baris = kata jawaban, kolom = kata pertanyaan)")
-            df = pd.DataFrame(att, index=[f"{i}. {w}" for i, w in enumerate(out + ['<eos>'])][: len(att)], columns=src)
+            df = pd.DataFrame(att, index=[f"{i}. {w}" for i, w in enumerate(out + ['<eos>'])][: len(att)],
+                              columns=[f"{j}. {w}" for j, w in enumerate(src)])  # nama kolom unik bila ada kata berulang
             st.dataframe(df.style.background_gradient(cmap="Blues", axis=1).format("{:.2f}"), use_container_width=True)
 
 with t2:

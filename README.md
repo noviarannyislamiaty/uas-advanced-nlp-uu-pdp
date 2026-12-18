@@ -20,6 +20,7 @@ Pelindungan Data Pribadi (UU PDP).
 | `Modelfile` | Konfigurasi Ollama untuk model LLM + LoRA |
 | `outputs/` | Hasil evaluasi, prediksi data uji, penilaian manual, dan pemilihan epoch |
 | `screenshots/` | Tangkapan layar demo |
+| `demo/demo_uas.mp4` | Video demo (sekitar 1 menit 45 detik) |
 | `Laporan UAS Advanced NLP - Noviaranny Islamiaty.pdf` | Laporan |
 
 ## Hasil pada data uji (53 pertanyaan)
