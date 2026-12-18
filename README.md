@@ -5,7 +5,7 @@ Pelindungan Data Pribadi (UU PDP).
 
 - Nama: Noviaranny Islamiaty
 - NIM: 251012000010
-- Dosen: Dr. Eng. Ahmad Musyafa, S.Kom., M.Kom.
+- Dosen pengampu: Dr. Eng. Ahmad Musyafa, S.Kom., M.Kom.
 - Program Studi Teknik Informatika S-2, Universitas Pamulang
 
 ## Isi repositori
